@@ -25,14 +25,14 @@ En los Screens de cada "Issue Type" de Creación -o todos los por Defecto- se de
 - El campo "Original Estimate"
 
 **Verificaciones Generales:**
-- Toda la configuración, campos, issues, y todo lo referido al proyecto debe estar en ingles
-- Cuando se crea un issue type o un Screens o un workflow debe tener descripción, por que hay varias configuraciones sin descripción
+* Toda la configuración, campos, issues, y todo lo referido al proyecto debe estar en ingles
+* Cuando se crea un issue type o un Screens o un workflow debe tener descripción, por que hay varias configuraciones sin descripción
 
 **Boards:**
 Los boards que se debe de crear son los siguientes:
-Analysis <Key Proyect> BOARD
-Development <Key Proyect> BOARD
-QA <Key Proyect> BOARD
+* Analysis <Key Proyect> BOARD
+* Development <Key Proyect> BOARD
+* QA <Key Proyect> BOARD
 
 **Notas:**
 Este proyecto no se puede usar para la ejecución de ningúno.
