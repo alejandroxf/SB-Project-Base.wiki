@@ -1,7 +1,7 @@
-Nombre del Proyecto: SB Proyecto Base
+**Nombre del Proyecto:** SB Proyecto Base
 Tipo de Proyecto: Scrum software development
 
-Issues:
+**Issues:**
 Task
 Bug
 Technical Issue
