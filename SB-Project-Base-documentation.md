@@ -1,4 +1,4 @@
-# **Configuración de Proyectos**
+# **Configuración de Proyectos en Jira Server**
 Se creo el Jira server el proyecto **SB Proyecto Base**, ese proyecto será la base de todos los proyecto que se crearán en SmartBusiness
 
 **Nombre del Proyecto:** SB Proyecto Base
@@ -33,7 +33,7 @@ En los Screens de cada "Issue Type" de Creación -o todos los por Defecto- se de
 Este proyecto no se puede usar para la ejecución de ningúno.
 
 
-# **Creación de Proyectos**
+# **Creación de Proyectos en Jira Server**
 Todo proyecto nuevo en SmartBusiness debe ser creado en base a **SB Proyecto Base**, para eso al momento de crear el proyecto en la pantalla _**Create project**_ se debe seleccionar la opción **Create with shared configuration Create with shared configuration**
 
 
