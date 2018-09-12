@@ -1,6 +1,6 @@
 Se creo el: SB Proyecto Base, ese proyecto será la base de todos los proyecto que se crearán en SmartBusiness
 
-**Nombre del Proyecto: **SB Proyecto Base
+**Nombre del Proyecto:** SB Proyecto Base
 
 **Tipo de Proyecto:** Scrum software development
 
