@@ -6,10 +6,10 @@ Se creo el: SB Proyecto Base, ese proyecto será la base de todos los proyecto q
 
 **Issues:**
 
-Task
-Bug
-Technical Issue
-Story
+* Task
+* Bug
+* Technical Issue
+* Story
 
 Workflows deben ser los siguientes:
 SmartBusiness Scrum US Workflow  --> Workflow para US (User Stories) 
