@@ -35,3 +35,5 @@ Este proyecto no se puede usar para la ejecución de ningúno.
 
 # **Creación de Proyectos**
 Todo proyecto nuevo en SmartBusiness debe ser creado en base a **SB Proyecto Base**, para eso al momento de crear el proyecto en la pantalla _**Create project**_ se debe seleccionar la opción **Create with shared configuration Create with shared configuration**
+
+
