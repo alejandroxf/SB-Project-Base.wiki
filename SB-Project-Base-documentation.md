@@ -1,3 +1,4 @@
+# **Configuración de Proyectos**
 Se creo el Jira server el proyecto ** SB Proyecto Base**, ese proyecto será la base de todos los proyecto que se crearán en SmartBusiness
 
 **Nombre del Proyecto:** SB Proyecto Base
@@ -27,4 +28,7 @@ En los Screens de cada "Issue Type" de Creación -o todos los por Defecto- se de
 
 - Toda la configuración, campos, issues, y todo lo referido al proyecto debe estar en ingles
 - Cuando se crea un issue type o un Screens o un workflow debe tener descripción por que hay varias configuraciones sin descripción
+
+
+# **Creación de Proyectos**
 
