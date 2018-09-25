@@ -30,7 +30,7 @@ En los Screens de cada "Issue Type" de Creación -o todos los por Defecto- se de
 
 **Boards:**
 Los boards que se debe de crear son los siguientes:
-* Analysis <Key Proyect> BOARD (New, Analysing, Reviewing, Ready for estimated)
+* Analysis <<Key Proyect>> BOARD (New, Analysing, Reviewing, Ready for estimated)
 * Development <Key Proyect> BOARD (New, Open,In progress, In code Review, Functional test, more work required, ready for release)
 * Support and QA <Key Proyect> BOARD (New, Reviewing, Need Clarification, Fixing, Ready for QA, In QA, Failed, QA Prod, Ready for Release y Released)
 
