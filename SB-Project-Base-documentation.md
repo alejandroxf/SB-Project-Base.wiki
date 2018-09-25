@@ -29,7 +29,7 @@ En los Screens de cada "Issue Type" de Creación -o todos los por Defecto- se de
 * Cuando se crea un issue type o un Screens o un workflow debe tener descripción, por que hay varias configuraciones sin descripción
 
 **Boards:**
-Los boards que se debe de crear son los siguientes:
+Los boards que se debe de crear son los siguientes, teniendo en cuenta los estatus en paréntesis, estos status deben ser las columnas de los boards:
 * Analysis `<Key Proyect>` BOARD (New, Analysing, Reviewing, Ready for estimated)
 * Development `<Key Proyect>` BOARD (New, Open,In progress, In code Review, Functional test, more work required, ready for release)
 * Support and QA `<Key Proyect>` BOARD (New, Reviewing, Need Clarification, Fixing, Ready for QA, In QA, Failed, QA Prod, Ready for Release y Released)
